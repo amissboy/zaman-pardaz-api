@@ -1,0 +1,12 @@
+# Local settings (contains the API key in plain text)
+config.json
+
+# Python / PyInstaller build output
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# Exported reports
+traffics_*.csv
